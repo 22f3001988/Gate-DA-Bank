@@ -1,0 +1,21 @@
+I need to convert this question into markdown format. All notation and math must be in KateX. The question will be on the topic of Machine Learning. To be specific it will be related to one of the following topics: K-Means, Gaussian Mixture Models, Linear Regression, Maximum Likelihood Estimation, Bayesian Estimation. What you need to do is the following:
+
+I will give you a picture of the questions and the options. There are 2 types of questions - option selecting questions and fill in the blank questions.
+
+For the option selecting questions:
+1. First type the question. 
+2. Then provide the options in markdown format such that the user must be able to select one or more options (it should be like a checkbox when displayed). 
+3. Then provide a callout called 'Answer' that can be toggled. By default it is not visible unless toggled. This should again repeat the options but the correct answer must be checked
+4. Provide a callout called 'Solution' that can be toggled. By default not visible unless toggled. Here provide a detailed step by step solution for the question but the tone of the solution must be like a reference material/textbook and not like an LLM wrote it.
+
+For the fill in the blank questions
+1. First type the question
+2. Provide a callout called 'Answer' that can be toggled. By default it is not visible unless toggled. Here, give the correct answer (no explanation).
+3. Provide a callout called 'Solution' that can be toggled. By default not visible unless toggled. Here provide a detailed step by step solution for the question but the tone of the solution must be like a reference material/textbook and not like an LLM wrote it.
+
+Here's the question
+
+
+
+For follow up questions:
+This is a follow up of the previous question. All the instructions are same except keep the original question details again before this one. In the solution it is sufficient if you lay out the solution to this portion of the question and need not solve all the steps to reach this point.
